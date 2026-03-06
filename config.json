@@ -1,0 +1,11 @@
+{
+  "unity_email": "YOUR_EMAIL@example.com",
+  "unity_password": "YOUR_PASSWORD",
+  "browser": "edge",
+  "headless_mode": false,
+  "debug_mode": false,
+  "auto_confirm": false,
+  "output_directory": "./unity_assets",
+  "max_wait_time": 10,
+  "delay_between_assets": 1
+}

@@ -1,0 +1,9 @@
+# Personal credentials - never commit these
+config.json
+
+# Runtime output and progress - personal to each user
+unity_assets/
+
+# Debug artifacts
+*.png
+debug_*.py
